@@ -1,12 +1,12 @@
-# Privacy Policy for [App Name]
+# Privacy Policy for Gravity Packer
 
-*Last updated: [Date]*
+*Last updated: December 5, 2026*
 
-[Your Name or Developer Name] ("we," "our," or "us") developed **[App Name]**. This page informs users of our policies regarding the collection, use, and disclosure of personal information.
+[Your Name or Developer Name] ("we," "our," or "us") developed **Gravity Packer**. This page informs users of our policies regarding the collection, use, and disclosure of personal information.
 
 ## Information Collection and Use
 
-**[App Name] does not collect, store, transmit, or share any personal or sensitive user data.** Any preferences, settings, or data created while using the app remain strictly on your device and are never sent to our servers or third parties.
+**Gravity Packer does not collect, store, transmit, or share any personal or sensitive user data.** Any preferences, settings, or data created while using the app remain strictly on your device and are never sent to our servers or third parties.
 
 ## Third-Party Services
 
