@@ -2,7 +2,7 @@
 
 *Last updated: December 5, 2026*
 
-[Your Name or Developer Name] ("we," "our," or "us") developed **Gravity Packer**. This page informs users of our policies regarding the collection, use, and disclosure of personal information.
+Jesus Cares Games ("we," "our," or "us") developed **Gravity Packer**. This page informs users of our policies regarding the collection, use, and disclosure of personal information.
 
 ## Information Collection and Use
 
@@ -22,4 +22,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 ## Contact Us
 
-If you have any questions or suggestions about this Privacy Policy, please contact us at [your-email@example.com](mailto:[your-email@example.com]).
+If you have any questions or suggestions about this Privacy Policy, please contact us at [jesuscaresgames+gravitypackerprivacypolicy@gmail.com](mailto:[jesuscaresgames+gravitypackerprivacypolicy@gmail.com]).
