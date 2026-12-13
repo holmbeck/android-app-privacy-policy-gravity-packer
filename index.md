@@ -34,7 +34,7 @@ Gravity Packer does not integrate third-party advertising networks or cross-app 
 You may permanently delete your Gravity Packer account and all associated cloud data (your Firebase Authentication account, player profile, display name, cloud progress backup, and all submitted leaderboard entries) at any time:
 
 - **In the App (Immediate)**: Open **Settings → Account → Delete Account & Data** and confirm deletion to immediately and permanently erase your account, cloud progress backup, and all leaderboard records. Separate guest progress stored locally on your device is not affected.
-- **By Email**: If you have uninstalled the app or prefer to request deletion outside the app, send a request to [jesuscaresgames+gravitypackerprivacypolicy@gmail.com](mailto:jesuscaresgames+gravitypackerprivacypolicy@gmail.com) from the Google email address associated with your account with the subject line **"Gravity Packer Account Deletion"**. We will permanently delete your account, cloud progress backup, and leaderboard records within 30 days.
+- **By Email**: If you have uninstalled the app or prefer to request deletion outside the app, send a request to [jesuscaresgames.contact+gravitypackerprivacypolicy@gmail.com](mailto:jesuscaresgames.contact+gravitypackerprivacypolicy@gmail.com) from the Google email address associated with your account with the subject line **"Gravity Packer Account Deletion"**. We will permanently delete your account, cloud progress backup, and leaderboard records within 30 days.
 - **Local Device Data**: You can clear locally stored game progress, Pouch inventory, autosaves, and settings at any time by clearing the app's storage in your device settings or uninstalling the app.
 
 ## Children's Privacy
@@ -47,4 +47,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 ## Contact Us
 
-If you have any questions, suggestions, or data deletion requests regarding this Privacy Policy, please contact us at [jesuscaresgames+gravitypackerprivacypolicy@gmail.com](mailto:jesuscaresgames+gravitypackerprivacypolicy@gmail.com).
+If you have any questions, suggestions, or data deletion requests regarding this Privacy Policy, please contact us at [jesuscaresgames.contact+gravitypackerprivacypolicy@gmail.com](mailto:jesuscaresgames.contact+gravitypackerprivacypolicy@gmail.com).
